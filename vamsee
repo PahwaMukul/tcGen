@@ -1,0 +1,13 @@
+Based on our current setup and technical limitations, only around 4% of the test cases are realistically automatable.
+
+The scenarios we cannot reliably automate include:
+
+* Synced passkey registration and authentication.
+* Cross-device passkey registration and authentication.
+* Passkey flows involving iCloud Keychain and Google Password Manager.
+* Real Windows Hello and platform-level authenticator interactions.
+* End-to-end validation requiring QR scanning, Bluetooth proximity and interactions between physical devices.
+
+We can automate certain UI interactions and device-bound passkey flows using virtual authenticators, but virtual authenticators cannot fully replicate real password managers, synced credentials or cross-device authentication behaviour.
+
+These are the main limitations behind the current automation feasibility assessment.
