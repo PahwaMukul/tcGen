@@ -1,0 +1,3 @@
+Playwright WebKit and Chromium:
+
+Playwright supports both WebKit (Safari) and Chromium (Chrome) and allows us to simulate device screen sizes and resolutions. However, it doesn’t provide access to native OS prompts or device-level passkey authentication, which are essential for our passkey testing.
